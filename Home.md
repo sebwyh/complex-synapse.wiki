@@ -1,0 +1,19 @@
+Independent parameters of the complex synapse model with block-wise non-stationarity:
+Naively we have 
+* Synapses: tau_W, beta, n,  
+* Environment: T_e, sigma, epsilon
+
+But we can always scale tau_W and beta by a factor and scale sigma and epsilon by the square root of that factor and the equations
+don't change. So only 5 out of the above parameters are independent. 
+(minor TODO: Explore time-scaling invariance)
+
+
+**TODO (week of 19 November):  **
+
+1. Run simulations with few (e.g. 3 each) different values of T_e and epsilon. 
+2. Things to probe:
+   - treat each row of W, as you treated w in the simple synapse case, and plot cos(theta) for that row as a function of 
+      time. And similarly, for each row plot the trajectory in the (y, orthog) plane. (Now if S is large, say, 10, don't need to plot every 
+      row, but plot every other way.) plots of different in both plot-types could appear on the same axes with different colors (ideally with a fix color-code, e.g. different shades of red, or some other gradient colormap). 
+  
+   - you are saving the entire history of v (post-synaptic response) and s (signal). Calculate the grand-total (meaning over the entire simulatin) correlation coefficient of v and s. This would give you one number per simulation. But then you can plot this number as a function of the parameters you vary over different simulations.
