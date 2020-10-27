@@ -8,7 +8,7 @@ don't change. So only 5 out of the above parameters are independent.
 (minor TODO: Explore time-scaling invariance)
 
 
-**TODO (week of 19 November):**
+**TODO (week of 19 October):**
 
 1. Run simulations with few (e.g. 3 each) different values of T_e and epsilon. 
 2. Things to probe:
