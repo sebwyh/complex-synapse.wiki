@@ -17,3 +17,8 @@ don't change. So only 5 out of the above parameters are independent.
       row, but plot every other way.) plots of different in both plot-types could appear on the same axes with different colors (ideally with a fix color-code, e.g. different shades of red, or some other gradient colormap). 
   
    - you are saving the entire history of v (post-synaptic response) and s (signal). Calculate the grand-total (meaning over the entire simulatin) correlation coefficient of v and s. This would give you one number per simulation. But then you can plot this number as a function of the parameters you vary over different simulations.
+
+**TODO (week of 26 October):**
+
+1. Code optimisation
+   - 
