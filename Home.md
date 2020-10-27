@@ -16,12 +16,14 @@ don't change. So only 5 out of the above parameters are independent.
       time. And similarly, for each row plot the trajectory in the (y, orthog) plane. (Now if S is large, say, 10, don't need to plot every 
       row, but plot every other way.) plots of different in both plot-types could appear on the same axes with different colors (ideally with a fix color-code, e.g. different shades of red, or some other gradient colormap). 
   
-   - you are saving the entire history of v (post-synaptic response) and s (signal). Calculate the grand-total (meaning over the entire simulatin) correlation coefficient of v and s. This would give you one number per simulation. But then you can plot this number as a function of the parameters you vary over different simulations.
+   - you are saving the entire history of v (post-synaptic response) and s (signal). Calculate the grand-total (meaning over the entire simulation) correlation coefficient of v and s. This would give you one number per simulation. But then you can plot this number as a function of the parameters you vary over different simulations.
 
 ***
 
 **TODO (week of 26 October):**
 
 1. Code optimisation:
-    * data structure for storing simulation history;
-    * 
+    * data structure for simulation history;
+    * time step size (see below).
+1. Expand range of $\epsilon$.
+1. 
