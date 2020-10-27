@@ -23,7 +23,7 @@ don't change. So only 5 out of the above parameters are independent.
 **TODO (week of 26 October):**
 
 1. Revise on linear systems and differential equations.
-1. Code optimisation:
+1. Code optimisation (prerequisite for mass sampling in order to compute experimental variance):
     * data structure for simulation history;
     * time step size: dependent on the fastest intrinsic timescale of the synapse system, i.e. the negative inverse of the largest eigenvalue of L.
 1. Leftovers from before:
