@@ -22,8 +22,12 @@ don't change. So only 5 out of the above parameters are independent.
 
 **TODO (week of 26 October):**
 
+1. Revise on linear systems and differential equations.
 1. Code optimisation:
     * data structure for simulation history;
-    * time step size (see below).
-1. Expand range of $\epsilon$.
-1. 
+    * time step size: dependent on the fastest intrinsic timescale of the synapse system, i.e. the negative inverse of the largest eigenvalue of L.
+1. Leftovers from before:
+    * expand range of epsilon;
+    * treat each row of W, as you treated w in the simple synapse case, and plot cos(theta) for that row as a function of time. And similarly, for each row plot the trajectory in the (y, orthog) plane;
+    * color-mapping;
+    * v-s correlation.
