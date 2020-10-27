@@ -20,5 +20,6 @@ don't change. So only 5 out of the above parameters are independent.
 
 **TODO (week of 26 October):**
 
-1. Code optimisation
-   - 
+1. Code optimisation:
+* data structure for storing simulation history;
+* 
