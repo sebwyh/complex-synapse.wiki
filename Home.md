@@ -18,8 +18,10 @@ don't change. So only 5 out of the above parameters are independent.
   
    - you are saving the entire history of v (post-synaptic response) and s (signal). Calculate the grand-total (meaning over the entire simulatin) correlation coefficient of v and s. This would give you one number per simulation. But then you can plot this number as a function of the parameters you vary over different simulations.
 
+***
+
 **TODO (week of 26 October):**
 
 1. Code optimisation:
-* data structure for storing simulation history;
-* 
+    * data structure for storing simulation history;
+    * 
