@@ -25,7 +25,7 @@ don't change. So only 5 out of the above parameters are independent.
 1. Revise on linear systems and differential equations.
 1. Code optimisation (prerequisite for mass sampling in order to compute experimental variance):
     * data structure for simulation history;
-    * time step size: dependent on the fastest intrinsic timescale of the synapse system, i.e. the negative inverse of the largest eigenvalue of L.
+    * time step size: dependent on the fastest intrinsic timescale of the synapse system, i.e. the negative inverse of the smallest eigenvalue of L (note that all of the eigenvalues should be real and negative).
 1. Leftovers from before:
     * expand range of epsilon;
     * treat each row of W, as you treated w in the simple synapse case, and plot cos(theta) for that row as a function of time. And similarly, for each row plot the trajectory in the (y, orthog) plane;
