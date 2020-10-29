@@ -23,11 +23,11 @@ don't change. So only 5 out of the above parameters are independent.
 **TODO (week of 26 October):**
 
 1. Revise on linear dynamical systems and ordinary differential equations.
-1. Code optimisation (prerequisite for mass sampling in order to compute experimental variance):
-    * data structure for simulation history (use numpy arrays instead of lists);
-    * time step size: dependent on the fastest intrinsic timescale of the synapse system, i.e. the negative inverse of the smallest eigenvalue of L (note that all of the eigenvalues should be real and negative).
-1. Leftovers from before:
-    * expand range of epsilon;
-    * treat each row of W, as you treated w in the simple synapse case, and plot cos(theta) for that row as a function of time. And similarly, for each row plot the trajectory in the (y, orthog) plane;
-    * color-mapping for the previous plots (fix the color code for different rows of W);
-    * v-s correlation.
+1. Code optimisation (prerequisite for mass sampling in order to compute experimental variance)
+    * Data structure for simulation history (use numpy arrays instead of lists)
+    * Time step size: dependent on the fastest intrinsic timescale of the synapse system, i.e. the negative inverse of the smallest eigenvalue of L (note that all of the eigenvalues should be real and negative).
+1. Leftovers from before
+    * Expand range of epsilon
+    * Treat each row of W as w is treated in the simple synapse case, and plot cos(theta) for that row as a function of time. And similarly, for each row plot the trajectory in the (y, orthog) plane
+    * Color-mapping for the previous plots (fix the color code for different rows of W)
+    * v-s correlation
