@@ -22,9 +22,9 @@ don't change. So only 5 out of the above parameters are independent.
 
 **TODO (week of 26 October):**
 
-1. Revise on linear systems and differential equations.
+1. Revise on linear dynamical systems and ordinary differential equations.
 1. Code optimisation (prerequisite for mass sampling in order to compute experimental variance):
-    * data structure for simulation history;
+    * data structure for simulation history (use numpy arrays instead of lists);
     * time step size: dependent on the fastest intrinsic timescale of the synapse system, i.e. the negative inverse of the smallest eigenvalue of L (note that all of the eigenvalues should be real and negative).
 1. Leftovers from before:
     * expand range of epsilon;
