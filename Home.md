@@ -29,5 +29,5 @@ don't change. So only 5 out of the above parameters are independent.
 1. Leftovers from before:
     * expand range of epsilon;
     * treat each row of W, as you treated w in the simple synapse case, and plot cos(theta) for that row as a function of time. And similarly, for each row plot the trajectory in the (y, orthog) plane;
-    * color-mapping;
+    * color-mapping for the previous plots (fix the color code for different rows of W);
     * v-s correlation.
