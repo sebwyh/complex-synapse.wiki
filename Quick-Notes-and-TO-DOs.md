@@ -14,7 +14,7 @@ don't change. So only 5 out of the above parameters are independent.
 2. Things to probe:
    - treat each row of W, as you treated w in the simple synapse case, and plot cos(theta) for that row as a function of 
       time. And similarly, for each row plot the trajectory in the (y, orthog) plane. (Now if S is large, say, 10, don't need to plot every 
-      row, but plot every other way.) plots of different in both plot-types could appear on the same axes with different colors (ideally with a fix color-code, e.g. different shades of red, or some other gradient colormap). 
+      row, but plot every other one.) plots of different in both plot-types could appear on the same axes with different colors (ideally with a fix color-code, e.g. different shades of red, or some other gradient colormap). 
   
    - you are saving the entire history of v (post-synaptic response) and s (signal). Calculate the grand-total (meaning over the entire simulation) correlation coefficient of v and s. This would give you one number per simulation. But then you can plot this number as a function of the parameters you vary over different simulations.
 
@@ -23,6 +23,7 @@ don't change. So only 5 out of the above parameters are independent.
 **TODO (week of 26 October):**
 
 1. Revise on linear dynamical systems and ordinary differential equations.
+    * Start with appendices of Dayan and Abbott book
 1. Code optimisation (prerequisite for mass sampling in order to compute experimental variance)
     * Data structure for simulation history (use numpy arrays instead of lists)
     * Time step size: dependent on the fastest intrinsic timescale of the synapse system, i.e. the negative inverse of the smallest eigenvalue of L (note that all of the eigenvalues should be real and negative).
@@ -30,4 +31,5 @@ don't change. So only 5 out of the above parameters are independent.
     * Expand range of epsilon
     * Treat each row of W as w is treated in the simple synapse case, and plot cos(theta) for that row as a function of time. And similarly, for each row plot the trajectory in the (y, orthog) plane
     * Color-mapping for the previous plots (fix the color code for different rows of W)
-    * v-s correlation
+    * v-s correlation (gives one number per simulation, can plot this number as function of parameters)
+    * explore time-scaling invariance
