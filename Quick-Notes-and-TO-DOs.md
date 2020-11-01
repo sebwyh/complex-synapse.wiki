@@ -7,6 +7,8 @@ But we can always scale tau_W and beta by a factor and scale sigma and epsilon b
 don't change. So only 5 out of the above parameters are independent (more specifically, 3 out of tau_W, beta, sigma and epsilon are independent?).
 (minor TODO: Explore time-scaling invariance)
 
+Note that when S=1, beta=0 the model is reduced to a simple synapse.
+
 
 **TODO (week of 19 October):**
 
