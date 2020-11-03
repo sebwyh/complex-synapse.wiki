@@ -1,7 +1,7 @@
 Independent parameters of the complex synapse model with block-wise non-stationarity:
 Naively we have 
-* Synapses: tau_W, beta, n,  
-* Environment: T_e, sigma, epsilon
+* Synapses: tau_W, beta, n
+* Environment: T_e, sigma, epsilon, z, 
 
 But we can always scale tau_W and beta by a factor and scale sigma and epsilon by the square root of that factor and the equations
 don't change. So only 5 out of the above parameters are independent (more specifically, 3 out of tau_W, beta, sigma and epsilon are independent?).
@@ -35,3 +35,18 @@ Note that when S=1, beta=0 the model is reduced to a simple synapse.
     * Color-mapping for the previous plots (fix the color code for different rows of W)
     * v-s correlation (gives one number per simulation, can plot this number as function of parameters)
     * explore time-scaling invariance
+
+***
+
+**TODO (week of 2 Nov):**
+
+Note: new parameters added, due to new way of updating y.
+
+1. Reading notes (focus: section 4). (Read other materials in parallel with progress in simulations.)
+1. Change the way y is randomly updated (keeping block structure), so that it is spread around z, the north pole with a controlled variance. See on Overleaf for details.
+1. Run the simulation over more 'blocks' (say 20).
+1. New figures:
+    * a grid (for different T_e and epsilon values) of axes with cos(theta_{w_i, y}) plotted against t
+    * similar to above, but on each axis plot instead cos(theta_{w_i, z}) (and potentially also cos(theta_{y,z}) on the same axes)
+Keep all data over all blocks, but plot only a few blocks (keep xlim changable).
+1. Keep both tau_W and beta both at unity, maybe play with n.
