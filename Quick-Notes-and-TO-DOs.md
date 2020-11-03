@@ -1,7 +1,7 @@
 Independent parameters of the complex synapse model with block-wise non-stationarity:
 Naively we have 
 * Synapses: tau_W, beta, n
-* Environment: T_e, sigma, epsilon, z, 
+* Environment: T_e, sigma, epsilon, z, upsilon
 
 But we can always scale tau_W and beta by a factor and scale sigma and epsilon by the square root of that factor and the equations
 don't change. So only 5 out of the above parameters are independent (more specifically, 3 out of tau_W, beta, sigma and epsilon are independent?).
