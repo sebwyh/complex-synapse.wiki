@@ -50,3 +50,6 @@ Keep both tau_W and beta both at unity, maybe play with n.
     * a grid (for different T_e and epsilon values) of axes with cos(theta_{w_i, y}) plotted against t
     * similar to above, but on each axis plot instead cos(theta_{w_i, z}) (and potentially also cos(theta_{y,z}) on the same axes)
 Keep all data over all blocks, but plot only a few blocks (keep xlim changable).
+1. Leftovers from before
+    * v-s correlation (gives one number per simulation, can plot this number as function of parameters)
+    * explore time-scaling invariance
