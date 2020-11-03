@@ -49,4 +49,4 @@ Note: new parameters added, due to new way of updating y.
     * a grid (for different T_e and epsilon values) of axes with cos(theta_{w_i, y}) plotted against t
     * similar to above, but on each axis plot instead cos(theta_{w_i, z}) (and potentially also cos(theta_{y,z}) on the same axes)
 Keep all data over all blocks, but plot only a few blocks (keep xlim changable).
-    Keep both tau_W and beta both at unity, maybe play with n.
+  Keep both tau_W and beta both at unity, maybe play with n.
