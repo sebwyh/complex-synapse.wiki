@@ -38,7 +38,7 @@ Note that when S=1, beta=0 the model is reduced to a simple synapse.
 
 ***
 
-**TODO (week of 2 Nov):**
+**TODO (3 Nov):**
 
 Note: new parameters added, due to new way of updating y.
 
@@ -50,6 +50,22 @@ Keep both tau_W and beta both at unity, maybe play with n.
     * a grid (for different T_e and epsilon values) of axes with cos(theta_{w_i, y}) plotted against t
     * similar to above, but on each axis plot instead cos(theta_{w_i, z}) (and potentially also cos(theta_{y,z}) on the same axes)
 Keep all data over all blocks, but plot only a few blocks (keep xlim changable).
+1. Leftovers from before
+    * v-s correlation (gives one number per simulation, can plot this number as function of parameters)
+    * explore time-scaling invariance
+
+***
+
+
+**TODO (6 Nov):**
+1. Presentation
+    * Videos on presentation skills
+    * By Tuesday 10 Nov: rough structure of presentation, preliminary slides
+    * By Friday 13 Nov: completed draft slides
+    * By Tuesday 17 Nov: refined slides and practised talked
+    * Contents: background, aim, high-level conceptual understanding, current results and intuitions, plans
+1. Fix simulation length in terms of t, instead of number of blocks. Choose length that allows the slowest weights to converge to z.
+1. Save data and figures.
 1. Leftovers from before
     * v-s correlation (gives one number per simulation, can plot this number as function of parameters)
     * explore time-scaling invariance
