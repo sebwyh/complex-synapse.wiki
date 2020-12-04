@@ -75,11 +75,11 @@ Keep all data over all blocks, but plot only a few blocks (keep xlim changable).
 **TODO (27 Nov):**
 1. Compute: 
     * correlation coefficient between s and (direction corrected version of) v;
-    * mean-square error (see Overleaf notes for definitions).
+    * mean squared error (see Overleaf notes for definitions).
 1. Plot for simple model: same plots of alignment as for complex models. Group plots for different tau_W values on same axes.
 1. Summary plots: correlation coefficient and MSE plotted over environmental parameters for both complex and simple models.
 
-*** 
+***
 
 **TODO (4 Dec):**
 1. Check the fixed point ansatz postulated in yashar_notes.tex (last section?): i.e. run a simulation with T_e = T, and check if at the end the steady state is approximately equal to the ansatz in overleaf
