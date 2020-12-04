@@ -69,3 +69,22 @@ Keep all data over all blocks, but plot only a few blocks (keep xlim changable).
 1. Leftovers from before
     * v-s correlation (gives one number per simulation, can plot this number as function of parameters)
     * explore time-scaling invariance
+
+***
+
+**TODO (27 Nov):**
+1. Compute: 
+    * correlation coefficient between s and (direction corrected version of) v;
+    * mean-square error (see Overleaf notes for definitions).
+1. Plot for simple model: same plots of alignment as for complex models. Group plots for different tau_W values on same axes.
+1. Summary plots: correlation coefficient and MSE plotted over environmental parameters for both complex and simple models.
+
+*** 
+
+**TODO (4 Dec):**
+1. Check the fixed point ansatz postulated in yashar_notes.tex (last section?): i.e. run a simulation with T_e = T, and check if at the end the steady state is approximately equal to the ansatz in overleaf
+1. Vary tau_w in a wide-enough range for simple synapses, try (1, 2, 5, 10, 20, 50, 100). But we should make sure that the intrinsic timescales of the complex synapse also fall within this range (especially for the fast timescales). 
+1. Following 2., make precise what is meant by intrinsic timescales in the complex case:
+    * eigenvalues of L?
+    * eigenvalues of the full linearised system?
+    * more "naive" but probably intuitive and useful measurement, e.g. R*C for each variable?
