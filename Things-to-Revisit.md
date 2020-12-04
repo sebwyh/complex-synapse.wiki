@@ -3,3 +3,5 @@
 1. Change of direction of alignment, and effects of different parameters on this.
 
 1. Utilise HPC.
+
+1. Currently to compute correlation and error, the first third of a 1000 time unit trial is cut off to exclude the first transient. This should be done with more finesse.
