@@ -88,3 +88,12 @@ Keep all data over all blocks, but plot only a few blocks (keep xlim changable).
     * eigenvalues of L?
     * eigenvalues of the full linearised system?
     * more "naive" but probably intuitive and useful measurement, e.g. R*C for each variable?
+
+***
+
+**TODO (15 Dec):**
+1. Compare convergence of k and r on the same plot.
+1. Check if the stability condition from analytics in Section 4 of yashar_notes.tex is satisfied (double check the derivations).
+1. Add methods in `Neuron` class to compute:
+    * the eigenvalues of L and corresponding time scales;
+    * the eigenvalues of the full linearised system as derived in Section 4 of yashar_notes.tex, and corresponding time scales.
