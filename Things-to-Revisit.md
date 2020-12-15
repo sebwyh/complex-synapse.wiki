@@ -7,3 +7,5 @@
 1. Currently to compute correlation and error, the first third of a 1000 time unit trial is cut off to exclude the first transient. This should be done with more finesse.
 
 1. Explore time-scaling invariance.
+
+1. Are the current slow time scales "too slow"? Averaging over only a few blocks should be enough, currently convergence of the slowest timescales takes place over ~10 blocks. Options: changing S or n.
