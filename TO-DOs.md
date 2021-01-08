@@ -100,11 +100,14 @@ Keep all data over all blocks, but plot only a few blocks (keep xlim changable).
 
 
 **TODO (8 Jan):**
+
 Technical milestone report:
-1. Divide 6 pages: 
+1. Divide 6 pages into: 
    * ~1.5 pages Intro/background, here you review the literature and cover the relevant conceptual topics in the order you did it in your talk (Non-stationary statistics/environment, Hebbian learning (HL), complex synapses). Citations: Benna & Fusi 2016, Iigaya et al. Nature Comm. (and relevant references therein -- as they relate to non-stationary environments/statistics with multiple or long timescales), Dayan & Abbott (or other ref's on "simple synapses" and Hebbian learning), and papers covered in the Journal Club on continual learning (the one Clopath lab). 
    * Methods/Model: 1-2 pages, the main technical part: equations for HL with simple and complex synapses, a sentence about simulation algorithm, and if you don't do appendix, then a summary of the fixed pt/stability/eigen analysis. 
    * Results: 1 or 2 figures (1-2 pages) with a brief caption and more thorough discussion/description in main text.
    * Discussion (optional, 0.5 pages -- alternatively you can put the "discussion" towards the end of Results).
    * Future plans (0.5-1 page) 
    * Appendix (optional, 0.5-1 page): technical about e.g. the linearization-based analysis of fixed point, its stability, eigenvalues and eigenvectors.
+1. Put a figure for model: panel a: Benna-Fusi beaker picture. panel b: the ffwd perceptron with many BF synapses (as in your slides).
+1. For results figures: for this figures you should have first figured out the "timescale matching" issue for comparison of simple vs complex. A small version of the y-angle and z-angle panels. And then make new "summary plots" where you plot R or E (the measures of merit) as a function of T_e and epsilon. 
