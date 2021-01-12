@@ -112,15 +112,17 @@ Technical milestone report:
    * Appendix (optional, 0.5-1 page): technical about e.g. the linearization-based analysis of fixed point, its stability, eigenvalues and eigenvectors.
 1. Put a figure for model: panel a: Benna-Fusi beaker picture. panel b: the ffwd perceptron with many BF synapses (as in your slides).
 1. For results figures: for this figures you should have first figured out the "timescale matching" issue for comparison of simple vs complex. A small version of the y-angle and z-angle panels. And then make new "summary plots" where you plot R or E (the measures of merit) as a function of T_e and epsilon. 
+    * Simulations for summary plots tbc, need to fix the neuron parameters to be used first.
+    * Formatting for summary plot needs consideration. For complex model, we could e.g. plot multiple curves, each for a different T_e value, on the same axes of R against epsilon. For simple model we need to also plot for multiple models - may need more axes? Potentially try 3D graphics, but probably won't be very clear.
 
 Future plans: 
 1. Make environment more complex/hierarchical:
- * Add at least one extra (longer) timescale: super-blocks. 
- * (probably won't have time for this but: make block lengths random from some distribution.)
+    * Add at least one extra (longer) timescale: super-blocks. 
+    * (probably won't have time for this but: make block lengths random from some distribution.)
 1. use another L (YA has some ideas about this to discuss later... use a certain random matrix)
 1. optimization of the complex synapse model
- * (least ambitious) a grid search of the parameters of the BF model (n, beta and S). 
- * (low priority?) potentially we could do gradient based optimization of the same parameters (n, beta, S). 
- * (most ambitious) to optimize in the full L-space. Here we really would need gradient-based optimisation. 
- * To discuss: choice of cost function (this could in principle simply be R or E. The complications of stochasticity. 
-   Come up with an "ensemble of environments": we don't want to optimise the complex synapse for a very specific env (meaning one with a given T_e, epsilon, etc). 
+    * (least ambitious) a grid search of the parameters of the BF model (n, beta and S). 
+    * (low priority?) potentially we could do gradient based optimization of the same parameters (n, beta, S). 
+    * (most ambitious) to optimize in the full L-space. Here we really would need gradient-based optimisation. 
+    * To discuss: choice of cost function (this could in principle simply be R or E. The complications of stochasticity. 
+    Come up with an "ensemble of environments": we don't want to optimise the complex synapse for a very specific env (meaning one with a given T_e, epsilon, etc). 
