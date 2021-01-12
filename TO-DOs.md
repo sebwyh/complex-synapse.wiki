@@ -125,4 +125,5 @@ Future plans:
     * (low priority?) potentially we could do gradient based optimization of the same parameters (n, beta, S). 
     * (most ambitious) to optimize in the full L-space. Here we really would need gradient-based optimisation. 
     * To discuss: choice of cost function (this could in principle simply be R or E. The complications of stochasticity. 
+
 Come up with an "ensemble of environments": we don't want to optimise the complex synapse for a very specific env (meaning one with a given T_e, epsilon, etc). 
