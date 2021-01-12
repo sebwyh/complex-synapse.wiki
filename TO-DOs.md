@@ -98,6 +98,7 @@ Keep all data over all blocks, but plot only a few blocks (keep xlim changable).
     * the eigenvalues of L and corresponding time scales;
     * the eigenvalues of the full linearised system as derived in Section 4 of yashar_notes.tex, and corresponding time scales.
 
+***
 
 **TODO (8 Jan):**
 
