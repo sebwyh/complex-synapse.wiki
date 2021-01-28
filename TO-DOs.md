@@ -126,3 +126,9 @@ Future plans:
     * (most ambitious) to optimize in the full L-space. Here we really would need gradient-based optimisation. 
     * To discuss: choice of cost function (this could in principle simply be R or E. The complications of stochasticity. 
     * Come up with an "ensemble of environments": we don't want to optimise the complex synapse for a very specific env (meaning one with a given T_e, epsilon, etc). 
+
+***
+
+**TODO (26 Jan):**
+1. Introduce a new environment parameter, that controls how quickly $u$ changes. In the current way u is updated (temporally uncorrelated samples), this is simply to change re-sampling u every dt to re-sampling every tau_u.
+1. Change the update of u and y from the current form to a smooth, temporally correlated update rule, e.g. Ornstein--Uhlenbeck process (see notes on overleaf).
