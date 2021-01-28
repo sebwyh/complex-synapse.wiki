@@ -130,5 +130,6 @@ Future plans:
 ***
 
 **TODO (26 Jan):**
-1. Introduce a new environment parameter, that controls how quickly $$u$$ changes. In the current way u is updated (temporally uncorrelated samples), this is simply to change re-sampling u every dt to re-sampling every tau_u.
+1. Introduce a new environment parameter, that controls how quickly u changes. In the current way u is updated (temporally uncorrelated samples), this is simply to change re-sampling u every dt to re-sampling every tau_u.
 1. Change the update of u and y from the current form to a smooth, temporally correlated update rule, e.g. Ornstein-Uhlenbeck process (see notes on overleaf).
+    * Definition of T_e (maybe we should call it tau_y now instead just to keep things consistent) and now also tau_u would change.
