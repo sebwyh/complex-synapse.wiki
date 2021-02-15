@@ -133,3 +133,11 @@ Future plans:
 1. Introduce a new environment parameter, that controls how quickly u changes. In the current way u is updated (temporally uncorrelated samples), this is simply to change re-sampling u every dt to re-sampling every tau_u.
 1. Change the update of u and y from the current form to a smooth, temporally correlated update rule, e.g. Ornstein-Uhlenbeck process (see notes on overleaf).
     * Definition of T_e (maybe we should call it tau_y now instead just to keep things consistent) and now also tau_u would change.
+
+
+***
+
+**TODO (12 Feb):**
+1. Summarise and rationalise current results with both block-update and O-U process environments. 
+1. Add a new level to the environmental time-scale hierarchy.
+    * Instead of fixing z, make z itself follow a O-U process with zero mean (normalisation?).
