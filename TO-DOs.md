@@ -152,3 +152,15 @@ Future plans:
 1. Still pending from before: add a new level to the environmental time-scale hierarchy.
     * Instead of fixing z, make z itself follow a O-U process with zero mean (normalisation?).
     * Implementation is done. What to do with it?
+
+***
+
+**TODO (26 Feb):**
+Mostly follow-ups to 23 Feb.
+1. We now essentially have proposed two parameters to be added to the original Benna-Fusi model. One is a multiplier on the off-diagonal elements of L (as mentioned above), the other is to separate the base of exponential increase/decrease of beaker size and connection size. This is now detailed on Overleaf. 
+    * Check for the stability conditions!
+    * If still has attractor, investigate time scales, etc.
+1. Colour maps for all previous results.
+1. Still pending from before (and unchanged from 23 Feb): add a new level to the environmental time-scale hierarchy.
+    * Instead of fixing z, make z itself follow a O-U process with zero mean (normalisation?).
+    * Implementation is done. What to do with it?
