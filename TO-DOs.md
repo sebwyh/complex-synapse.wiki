@@ -164,3 +164,12 @@ Mostly follow-ups to 23 Feb.
 1. Still pending from before (and unchanged from 23 Feb): add a new level to the environmental time-scale hierarchy.
     * Instead of fixing z, make z itself follow a O-U process with zero mean (normalisation?).
     * Implementation is done. What to do with it?
+
+***
+
+**TODO (5 Mar):**
+1. (See first bullet of the first item under 26 Feb) Change of implementation: to check stability conditions, use Eq. 44, 45 in yashar_notes to compute \tilde{lambda} directly from parameters, and compare with 0.
+1. Check the steady state norms of weight vectors in different environments when gamma=1.
+1. Plot as a benchmark the performance (with colormaps) of a "naive" estimator: one that simply projects input in the z direction (or equivalently, fixes the weight vector to z direction). This should really depend only on sigma_y for long enough trials.
+1. Change of implementation: Oja rule update. See Yashar's email on 06/03 for details. 
+NOW THE IMPORTANT STUFF.
