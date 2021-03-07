@@ -174,4 +174,4 @@ Mostly follow-ups to 23 Feb.
 1. Change of implementation: Oja rule update. See Yashar's email on 06/03 for details. 
 
 NOW THE IMPORTANT STUFF.
-1. ASDF
+5. ASDF
