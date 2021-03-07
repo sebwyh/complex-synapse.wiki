@@ -172,6 +172,4 @@ Mostly follow-ups to 23 Feb.
 1. Check the steady state norms of weight vectors in different environments when gamma=1.
 1. Plot as a benchmark the performance (with colormaps) of a "naive" estimator: one that simply projects input in the z direction (or equivalently, fixes the weight vector to z direction). This should really depend only on sigma_y for long enough trials.
 1. Change of implementation: Oja rule update. See Yashar's email on 06/03 for details. 
-
-NOW THE IMPORTANT STUFF.
-5. ASDF
+1. NOW THE IMPORTANT STUFF. So far, we have always used only the first row of weight matrix W to represent the actual synaptic efficacies - there is no real reason to only limit ourselves to this kind of representation! 
