@@ -175,3 +175,13 @@ Mostly follow-ups to 23 Feb.
 1. Leftover from before: plot colormaps for old results.
 1. NOW THE IMPORTANT STUFF. So far, we have always used only the first row of weight matrix W to represent the actual synaptic efficacies - there is no real reason to only limit ourselves to this kind of representation! 
     * I'm putting detailed discussion of motivation and specific changes to the model in Overleaf notes.
+
+***
+
+**TODO (9 Mar):**
+1. Switch the sign in the exponent in the definition of vector p.
+1. Check the stability conditions for the new model.
+1. Pending from before:
+    * Check the steady state norms of weight vectors in different environments when gamma=1.
+    * Plot as a benchmark the performance (with colormaps) of a "naive" estimator: one that simply projects input in the z direction (or equivalently, fixes the weight vector to z direction). This should really depend only on sigma_y for long enough trials.
+    * Plot colormaps for old results.
