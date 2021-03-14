@@ -192,5 +192,7 @@ Mostly follow-ups to 23 Feb.
 **12 Mar:**
 1. Check how the steady state norms of weight vectors depend on environmental parameters.
 1. Change the greyscale colormaps to bipolar mapping, relative to the naive estimator (see last time).
+1. Experiment with different sigma_y values.
+1. Investigate: Bayesian PCA.
 1. Pending from before:
     * Plot colormaps for old results.
