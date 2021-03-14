@@ -9,3 +9,6 @@
 1. Explore time-scaling invariance.
 
 1. Are the current slow time scales "too slow"? Averaging over only a few blocks should be enough, currently convergence of the slowest timescales takes place over ~10 blocks. Options: changing S or n.
+
+1. Instead of fixing z, make z itself follow a O-U process with zero mean (normalisation?).
+    * Implementation is done. What to do with it?
