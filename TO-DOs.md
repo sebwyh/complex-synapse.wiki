@@ -185,3 +185,12 @@ Mostly follow-ups to 23 Feb.
     * Check the steady state norms of weight vectors in different environments when gamma=1.
     * Plot as a benchmark the performance (with colormaps) of a "naive" estimator: one that simply projects input in the z direction (or equivalently, fixes the weight vector to z direction). This should really depend only on sigma_y for long enough trials.
     * Plot colormaps for old results.
+
+
+***
+
+**12 Mar:**
+1. Check how the steady state norms of weight vectors depend on environmental parameters.
+1. Pending from before:
+    * Plot as a benchmark the performance (with colormaps) of a "naive" estimator: one that simply projects input in the z direction (or equivalently, fixes the weight vector to z direction). This should really depend only on sigma_y for long enough trials.
+    * Plot colormaps for old results.
