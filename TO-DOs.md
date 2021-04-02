@@ -196,3 +196,13 @@ Mostly follow-ups to 23 Feb.
 1. Investigate: Bayesian PCA.
 1. Pending from before:
     * Plot colormaps for old results.
+
+
+***
+
+**26 Mar:**
+1. Time convergence: (roughly) constant number of "y-blocks" or absolute time when we change sigma_y?
+1. Run simulation with z changing in a blocky fashion over the whole hypersphere. 
+1. Pending from before:
+    * Plot colormaps for old results.
+    * Investigate: Bayesian PCA.
