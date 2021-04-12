@@ -212,6 +212,7 @@ Mostly follow-ups to 23 Feb.
 **06 April:**
 1. Try and see if separate trends for epsilon<1 and epsilon>=1 can be found over all simulations run so far.
 1. Generalise "input direction" in a way similar to what has been done to the output direction.
+    * Stability?
 1. Pending from before:
     * Plot colormaps for old results.
     * Investigate: Bayesian PCA.
